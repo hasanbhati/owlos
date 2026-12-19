@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-19T09:33:28.046Z",
+        "reason": "Claude triage: false positive. The static parse of index.html sees no styles because Vite imports style.css from src/main.js, so every role reads 16px; the live-URL detect run (real CSS: display headings up to 6rem over 17px body) returned no findings."
+      }
+    ]
+  }
+}
